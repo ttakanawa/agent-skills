@@ -1,10 +1,10 @@
 ---
-name: update-commit-message
+name: reword-commit
 description: Update an existing commit message.
 argument-hint: <commit-hash>
 ---
 
-# Update Commit Message
+# Reword Commit
 
 Update the specified commit's message using the bundled helper.
 
